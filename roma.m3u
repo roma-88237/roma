@@ -17,6 +17,80 @@ https://operativmm.az/tvs/arb/stream5/index.m3u8
 https://operativmm.az/tvs/az/stream9/index.m3u8
 #EXTINF:0 group-title="Azərbaycan",ARB 24
 https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 tvg-name="Animal Planet" group-title="Rusiya" audio-track="rus",[Природа] Animal Planet
+http://185.32.44.154/animalplanet/index.m3u8
+#EXTINF:-1 tvg-name="Nat Geo Wild" group-title="Rusiya" audio-track="rus",[Природа] Nat Geo Wild
+http://185.32.44.154/natgeowild/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel" group-title="Rusiya" audio-track="rus",[Природа] Discovery Channel
+http://185.32.44.154/discoverychannel/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic" group-title="Rusiya" audio-track="rus",[Природа] National Geographic
+http://185.32.44.154/nationalgeographic/index.m3u8
+#EXTINF:-1 tvg-name="Зоопарк" group-title="Rusiya" audio-track="rus",[Природа] Зоопарк
+http://178.134.1.158:8081/zoopark/index.m3u8
+#EXTINF:-1 tvg-name="Viju Nature" group-title="Rusiya" audio-track="rus",[Природа] Viju Nature
+https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
+#EXTINF:-1 tvg-name="Моя Планета" group-title="Rusiya" audio-track="rus",[Природа] Моя Планета
+http://vod.tuva.ru/myplanet/index.m3u8
+#EXTINF:-1 tvg-name="Viju+ Planet" group-title="Rusiya" audio-track="rus",[Природа] Viju+ Planet
+http://176.113.48.221:8986/98
+#EXTINF:-1 tvg-name="Terra" group-title="Rusiya" audio-track="rus",[Природа] Terra
+http://pvr-spb-03.tlgx.ru:8987/CH_S03_TERRA/index.m3u8
+#EXTINF:-1 tvg-name="Кинохит" group-title="Rusiya" audio-track="rus",[Фильмы] Кинохит
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
+#EXTINF:-1 tvg-name="Кинопремьера" group-title="Rusiya" audio-track="rus",[Фильмы] Кинопремьера
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+#EXTINF:-1 tvg-name="Киномикс" group-title="Rusiya" audio-track="rus",[Фильмы] Киномикс
+http://93.170.254.17/Kinomiks/index.m3u8
+#EXTINF:-1 tvg-name="Киносемья" group-title="Rusiya" audio-track="rus",[Фильмы] Киносемья
+http://185.121.1.163:8083/Kinosemya/index.m3u8
+#EXTINF:-1 tvg-name="Киносвидание" group-title="Rusiya" audio-track="rus",[Фильмы] Киносвидание
+http://185.32.44.154/kinosvidanie/index.m3u8
+#EXTINF:-1 tvg-name="Кинокомедия" group-title="Rusiya" audio-track="rus",[Фильмы] Кинокомедия
+https://flussonic.mkpnet.ru/tv-937f4570528e773b/video.m3u8
+#EXTINF:-1 tvg-name="Киноужас" group-title="Rusiya" audio-track="rus",[Фильмы] Киноужас
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
+#EXTINF:-1 tvg-name="Мужское кино" group-title="Rusiya" audio-track="rus",[Фильмы] Мужское кино
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:-1 tvg-name="Viju+ Megahit" group-title="Rusiya" audio-track="rus",[Фильмы] Viju+ Megahit
+http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
+#EXTINF:-1 tvg-name="Viju+ Premiere" group-title="Rusiya" audio-track="rus",[Фильмы] Viju+ Premiere
+http://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+#EXTINF:-1 tvg-name="Viju+ Comedy" group-title="Rusiya" audio-track="rus",[Фильмы] Viju+ Comedy
+http://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+#EXTINF:-1 tvg-name="Viju TV1000" group-title="Rusiya" audio-track="rus",[Фильмы] Viju TV1000
+https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
+#EXTINF:-1 tvg-name="Viju TV1000 Action" group-title="Rusiya" audio-track="rus",[Фильмы] Viju TV1000 Action
+https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
+#EXTINF:-1 tvg-name="Еврокино" group-title="Rusiya" audio-track="rus",[Фильмы] Еврокино
+http://178.134.1.158:8081/eurokino/index.m3u8
+#EXTINF:-1 tvg-name="Иллюзион+" group-title="Rusiya" audio-track="rus",[Фильмы] Иллюзион+
+http://185.32.44.154/illuzion/index.m3u8
+#EXTINF:-1 tvg-name="НСТ" group-title="Rusiya" audio-track="rus",[Фильмы] НСТ
+https://vod.tuva.ru/nst/index.m3u8
+#EXTINF:-1 tvg-name="Синема" group-title="Rusiya" audio-track="rus",[Фильмы] Синема
+http://85.117.61.97:8000/play/a01a/index.m3u8
+#EXTINF:-1 tvg-name="Индийское кино" group-title="Rusiya" audio-track="rus",[Фильмы] Индийское кино
+http://188.113.190.12/329/index.m3u8
+#EXTINF:-1 tvg-name="Amedia Premium" group-title="Rusiya" audio-track="rus",[Сериалы] Amedia Premium
+http://185.32.44.154/AmediaPremium/index.m3u8
+#EXTINF:-1 tvg-name="Amedia Hit" group-title="Rusiya" audio-track="rus",[Сериалы] Amedia Hit
+http://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
+#EXTINF:-1 tvg-name="Amedia 1" group-title="Rusiya" audio-track="rus",[Сериалы] Amedia 1
+http://58.147.140.106:8000/play/a0ji/index.m3u8
+#EXTINF:-1 tvg-name="Amedia 2" group-title="Rusiya" audio-track="rus",[Сериалы] Amedia 2
+http://58.147.140.106:8000/play/a0jj/index.m3u8
+#EXTINF:-1 tvg-name="Киносерия" group-title="Rusiya" audio-track="rus",[Сериалы] Киносерия
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-name="Дорама" group-title="Rusiya" audio-track="rus",[Сериалы] Дорама
+https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-name="Кинеко" group-title="Rusiya" audio-track="rus",[Сериалы] Кинеко
+http://185.121.1.163:8083/Kineko/index.m3u8
+#EXTINF:-1 tvg-name="Viju+ Serial" group-title="Rusiya" audio-track="rus",[Сериалы] Viju+ Serial
+http://176.113.48.221:8986/68
+#EXTINF:-1 tvg-name="Бокс ТВ" group-title="Rusiya" audio-track="rus",[ММА и бокс] Бокс ТВ
+http://185.32.44.154/bokstv/index.m3u8
+#EXTINF:-1 tvg-name="Матч! Планета" group-title="Rusiya" audio-track="rus",[ММА и бокс] Матч! Планета
+http://91.205.196.7:8000/play/a02u
 #EXTINF:0 group-title="Azərbaycan",Kanal S
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 #EXTINF:0 group-title="Azərbaycan",Medeniyyet TV (720p)
@@ -343,80 +417,6 @@ https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
 https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Yakutiya24.ru" tvg-logo="https://i.imgur.com/2BAQklm.png" group-title="Rusiya",Якутия 24
 https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Animal Planet" group-title="RU | Природа и животные" audio-track="rus",Animal Planet
-http://185.32.44.154/animalplanet/index.m3u8
-#EXTINF:-1 tvg-name="Nat Geo Wild" group-title="RU | Природа и животные" audio-track="rus",Nat Geo Wild
-http://185.32.44.154/natgeowild/index.m3u8
-#EXTINF:-1 tvg-name="Discovery Channel" group-title="RU | Природа и животные" audio-track="rus",Discovery Channel
-http://185.32.44.154/discoverychannel/index.m3u8
-#EXTINF:-1 tvg-name="National Geographic" group-title="RU | Природа и животные" audio-track="rus",National Geographic
-http://185.32.44.154/nationalgeographic/index.m3u8
-#EXTINF:-1 tvg-name="Зоопарк" group-title="RU | Природа и животные" audio-track="rus",Зоопарк
-http://178.134.1.158:8081/zoopark/index.m3u8
-#EXTINF:-1 tvg-name="Viju Nature" group-title="RU | Природа и животные" audio-track="rus",Viju Nature
-https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
-#EXTINF:-1 tvg-name="Моя Планета" group-title="RU | Природа и животные" audio-track="rus",Моя Планета
-http://vod.tuva.ru/myplanet/index.m3u8
-#EXTINF:-1 tvg-name="Viju+ Planet" group-title="RU | Природа и животные" audio-track="rus",Viju+ Planet
-http://176.113.48.221:8986/98
-#EXTINF:-1 tvg-name="Terra" group-title="RU | Природа и животные" audio-track="rus",Terra
-http://pvr-spb-03.tlgx.ru:8987/CH_S03_TERRA/index.m3u8
-#EXTINF:-1 tvg-name="Кинохит" group-title="RU | Зарубежные фильмы" audio-track="rus",Кинохит
-https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
-#EXTINF:-1 tvg-name="Кинопремьера" group-title="RU | Зарубежные фильмы" audio-track="rus",Кинопремьера
-http://185.121.1.163:8083/Kinopremyera/index.m3u8
-#EXTINF:-1 tvg-name="Киномикс" group-title="RU | Зарубежные фильмы" audio-track="rus",Киномикс
-http://93.170.254.17/Kinomiks/index.m3u8
-#EXTINF:-1 tvg-name="Киносемья" group-title="RU | Зарубежные фильмы" audio-track="rus",Киносемья
-http://185.121.1.163:8083/Kinosemya/index.m3u8
-#EXTINF:-1 tvg-name="Киносвидание" group-title="RU | Зарубежные фильмы" audio-track="rus",Киносвидание
-http://185.32.44.154/kinosvidanie/index.m3u8
-#EXTINF:-1 tvg-name="Кинокомедия" group-title="RU | Зарубежные фильмы" audio-track="rus",Кинокомедия
-https://flussonic.mkpnet.ru/tv-937f4570528e773b/video.m3u8
-#EXTINF:-1 tvg-name="Киноужас" group-title="RU | Зарубежные фильмы" audio-track="rus",Киноужас
-http://185.121.1.163:8083/Kinouzhas/index.m3u8
-#EXTINF:-1 tvg-name="Мужское кино" group-title="RU | Зарубежные фильмы" audio-track="rus",Мужское кино
-http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
-#EXTINF:-1 tvg-name="Viju+ Megahit" group-title="RU | Зарубежные фильмы" audio-track="rus",Viju+ Megahit
-http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
-#EXTINF:-1 tvg-name="Viju+ Premiere" group-title="RU | Зарубежные фильмы" audio-track="rus",Viju+ Premiere
-http://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
-#EXTINF:-1 tvg-name="Viju+ Comedy" group-title="RU | Зарубежные фильмы" audio-track="rus",Viju+ Comedy
-http://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
-#EXTINF:-1 tvg-name="Viju TV1000" group-title="RU | Зарубежные фильмы" audio-track="rus",Viju TV1000
-https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
-#EXTINF:-1 tvg-name="Viju TV1000 Action" group-title="RU | Зарубежные фильмы" audio-track="rus",Viju TV1000 Action
-https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
-#EXTINF:-1 tvg-name="Еврокино" group-title="RU | Зарубежные фильмы" audio-track="rus",Еврокино
-http://178.134.1.158:8081/eurokino/index.m3u8
-#EXTINF:-1 tvg-name="Иллюзион+" group-title="RU | Зарубежные фильмы" audio-track="rus",Иллюзион+
-http://185.32.44.154/illuzion/index.m3u8
-#EXTINF:-1 tvg-name="НСТ" group-title="RU | Зарубежные фильмы" audio-track="rus",НСТ
-https://vod.tuva.ru/nst/index.m3u8
-#EXTINF:-1 tvg-name="Синема" group-title="RU | Зарубежные фильмы" audio-track="rus",Синема
-http://85.117.61.97:8000/play/a01a/index.m3u8
-#EXTINF:-1 tvg-name="Индийское кино" group-title="RU | Зарубежные фильмы" audio-track="rus",Индийское кино
-http://188.113.190.12/329/index.m3u8
-#EXTINF:-1 tvg-name="Amedia Premium" group-title="RU | Зарубежные сериалы" audio-track="rus",Amedia Premium
-http://185.32.44.154/AmediaPremium/index.m3u8
-#EXTINF:-1 tvg-name="Amedia Hit" group-title="RU | Зарубежные сериалы" audio-track="rus",Amedia Hit
-http://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
-#EXTINF:-1 tvg-name="Amedia 1" group-title="RU | Зарубежные сериалы" audio-track="rus",Amedia 1
-http://58.147.140.106:8000/play/a0ji/index.m3u8
-#EXTINF:-1 tvg-name="Amedia 2" group-title="RU | Зарубежные сериалы" audio-track="rus",Amedia 2
-http://58.147.140.106:8000/play/a0jj/index.m3u8
-#EXTINF:-1 tvg-name="Киносерия" group-title="RU | Зарубежные сериалы" audio-track="rus",Киносерия
-https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-name="Дорама" group-title="RU | Зарубежные сериалы" audio-track="rus",Дорама
-https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-name="Кинеко" group-title="RU | Зарубежные сериалы" audio-track="rus",Кинеко
-http://185.121.1.163:8083/Kineko/index.m3u8
-#EXTINF:-1 tvg-name="Viju+ Serial" group-title="RU | Зарубежные сериалы" audio-track="rus",Viju+ Serial
-http://176.113.48.221:8986/68
-#EXTINF:-1 tvg-name="Бокс ТВ" group-title="RU | ММА и бокс" audio-track="rus",Бокс ТВ
-http://185.32.44.154/bokstv/index.m3u8
-#EXTINF:-1 tvg-name="Матч! Планета" group-title="RU | ММА и бокс" audio-track="rus",Матч! Планета
-http://91.205.196.7:8000/play/a02u
 #EXTINF:0 group-title="Türkiyə",Kanal D (1080p)
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:0 group-title="Türkiyə",Star TV (720p)
